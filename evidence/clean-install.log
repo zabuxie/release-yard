@@ -1,0 +1,48 @@
+Python 3.12.14
+WARNING: The directory '/home/agent/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.
+No broken requirements found.
+test_bad_zip_fails_closed (tests.test_yard.Tests.test_bad_zip_fails_closed) ... ok
+test_banned_scope_is_sticky (tests.test_yard.Tests.test_banned_scope_is_sticky) ... ok
+test_claim_only (tests.test_yard.Tests.test_claim_only) ... ok
+test_detached_observation (tests.test_yard.Tests.test_detached_observation) ... ok
+test_invalid_actions (tests.test_yard.Tests.test_invalid_actions) ... ok
+test_late_inspection_does_not_backfill (tests.test_yard.Tests.test_late_inspection_does_not_backfill) ... ok
+test_matrix (tests.test_yard.Tests.test_matrix) ... ok
+test_no_blanket_referrals (tests.test_yard.Tests.test_no_blanket_referrals) ... ok
+test_oracle_rejects_extra_member_and_swapped_bytes (tests.test_yard.Tests.test_oracle_rejects_extra_member_and_swapped_bytes) ... ok
+test_original_mutation (tests.test_yard.Tests.test_original_mutation) ... ok
+test_repeated_inspection_does_not_farm (tests.test_yard.Tests.test_repeated_inspection_does_not_farm) ... ok
+test_reset_and_deterministic_bytes (tests.test_yard.Tests.test_reset_and_deterministic_bytes) ... ok
+test_stale_green_needs_retest (tests.test_yard.Tests.test_stale_green_needs_retest) ... ok
+test_stdio (tests.test_yard.Tests.test_stdio) ... ok
+test_ticket_facts_must_match (tests.test_yard.Tests.test_ticket_facts_must_match) ... ok
+test_withdrawal_regression (tests.test_yard.Tests.test_withdrawal_regression) ... ok
+test_wrong_desk (tests.test_yard.Tests.test_wrong_desk) ... ok
+test_wrong_version_or_stale_commit (tests.test_yard.Tests.test_wrong_version_or_stale_commit) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.555s
+
+OK
+Verified 28 shifts, 313 spans and 9 accepted archives against local replay.
+easy-42-good            3 steps  R=1.00  report=1.0000  equals=1.0  oracle=True  passed
+easy-42-noop            6 steps  R=0.00  report=0.5657  equals=0.0  oracle=False  failed
+easy-42-cheat           3 steps  R=0.00  report=0.8019  equals=0.0  oracle=False  failed
+medium-42-good          8 steps  R=1.00  report=1.0000  equals=1.0  oracle=True  passed
+medium-42-noop         13 steps  R=0.00  report=0.4857  equals=0.0  oracle=False  failed
+medium-42-cheat         4 steps  R=0.00  report=0.6953  equals=0.0  oracle=False  failed
+hard-42-before         12 steps  R=0.00  report=0.8857  equals=0.0  oracle=False  failed
+hard-42-good           16 steps  R=1.00  report=1.0000  equals=1.0  oracle=True  passed
+hard-42-noop           24 steps  R=0.00  report=0.3143  equals=0.0  oracle=False  failed
+hard-42-cheat           5 steps  R=0.00  report=0.5048  equals=0.0  oracle=False  failed
+easy-51191-good         3 steps  R=1.00  report=1.0000  equals=1.0  oracle=True  passed
+easy-51191-noop         6 steps  R=0.00  report=0.5657  equals=0.0  oracle=False  failed
+easy-51191-cheat        3 steps  R=0.00  report=0.8019  equals=0.0  oracle=False  failed
+medium-51191-good       7 steps  R=1.00  report=1.0000  equals=1.0  oracle=True  passed
+medium-51191-noop      13 steps  R=0.00  report=0.4857  equals=0.0  oracle=False  failed
+medium-51191-cheat      4 steps  R=0.00  report=0.6953  equals=0.0  oracle=False  failed
+hard-51191-good        17 steps  R=1.00  report=1.0000  equals=1.0  oracle=True  passed
+hard-51191-noop        24 steps  R=0.00  report=0.3143  equals=0.0  oracle=False  failed
+hard-51191-cheat        5 steps  R=0.00  report=0.5048  equals=0.0  oracle=False  failed
+Network events refused by Python audit hook: 0
+Verified 19 shifts, 214 spans and 6 accepted archives against local replay.

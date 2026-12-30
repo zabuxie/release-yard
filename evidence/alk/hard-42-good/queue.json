@@ -1,0 +1,10 @@
+{
+  "packs/harbor.json": {
+    "owner": "qa",
+    "evidence": {
+      "B130": "failed",
+      "B195": "failed"
+    },
+    "supported": true
+  }
+}

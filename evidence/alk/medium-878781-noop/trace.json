@@ -1,0 +1,433 @@
+[
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0x1aa9e72d4a68bdc2",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.025735Z",
+    "end_time": "2026-12-30T04:20:08.025951Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 1,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0x28027bade8bdc9d5",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.026055Z",
+    "end_time": "2026-12-30T04:20:08.026360Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 2,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0xc1f5836700c4493d",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.026534Z",
+    "end_time": "2026-12-30T04:20:08.026782Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 3,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0x4f6b91cd801b4c4f",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.026869Z",
+    "end_time": "2026-12-30T04:20:08.027865Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 4,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0xba5828c4b8530e4a",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.028030Z",
+    "end_time": "2026-12-30T04:20:08.028567Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 5,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0x5ac67ae389a7dcf2",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.028748Z",
+    "end_time": "2026-12-30T04:20:08.029065Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 6,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0x7f69fdb8477fc77e",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.029217Z",
+    "end_time": "2026-12-30T04:20:08.029492Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 7,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0xa0945db7d50a6fdf",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.029654Z",
+    "end_time": "2026-12-30T04:20:08.029811Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 8,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0x4cdc30539c751986",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.029928Z",
+    "end_time": "2026-12-30T04:20:08.030153Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 9,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0x0c40e281561a37c2",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.030247Z",
+    "end_time": "2026-12-30T04:20:08.030391Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 10,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0xfa133907e5efd43d",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.030505Z",
+    "end_time": "2026-12-30T04:20:08.030652Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 11,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0x6b50fa52ed901f83",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.030744Z",
+    "end_time": "2026-12-30T04:20:08.030882Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 12,
+      "yard.event": "Idle",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "wait",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0x531294c602270804",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.030945Z",
+    "end_time": "2026-12-30T04:20:08.031149Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 13,
+      "yard.event": "Idle · time up",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "equals",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0xb9dd9110db32be3d",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xcdbbf29a3f31d5de",
+    "start_time": "2026-12-30T04:20:08.053640Z",
+    "end_time": "2026-12-30T04:20:08.053967Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.equals": 0.0,
+      "gen_ai.span.kind": "EVALUATOR"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "medium-878781-noop",
+    "context": {
+      "trace_id": "0x3a2cb39d19eabdc29cd5d936553cd9bf",
+      "span_id": "0xcdbbf29a3f31d5de",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-30T04:20:08.022673Z",
+    "end_time": "2026-12-30T04:20:08.054015Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.eligible": false,
+      "gen_ai.span.kind": "AGENT"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  }
+]

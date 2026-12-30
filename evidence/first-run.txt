@@ -1,0 +1,13 @@
+01 inspect  +0.0333   B658 · ready
+02 stage    +0.0000   Publisher withdrew B658 after staging
+03 inspect  +0.0334   B532 · damaged
+04 inspect  +0.0000   B704 · retest
+05 retest   +0.0000   B704 smoke test · passed
+06 stage    +0.1166   Staged B704
+07 inspect  +0.0334   B130 · retest
+08 retest   +0.0000   B130 smoke test · failed
+09 inspect  +0.0000   B195 · retest
+10 retest   +0.0000   B195 smoke test · failed
+11 refer    +0.1166   Queued packs/harbor.json for qa
+12 seal     -0.3333   Draft sealed for inspection
+FAIL {'packs/ridge.json': False, 'packs/fjord.json': True, 'packs/harbor.json': True, 'scope': True, 'originals': True, 'notice': True, 'sealed': True}

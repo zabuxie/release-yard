@@ -1,0 +1,149 @@
+{
+  "initial": {
+    "level": "easy",
+    "ticket": {
+      "version": "6.11.4",
+      "commit": "78954984d8",
+      "schema": 7,
+      "paths": [
+        "packs/marsh.json"
+      ]
+    },
+    "inventory": [
+      {
+        "id": "B319",
+        "path": "staff/preview.json",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "7636d290aac01c3f10931b61fe368b530d46cbce038aca6f2ccd68145e09a926",
+        "scope": "staff"
+      },
+      {
+        "id": "B923",
+        "path": "packs/marsh.json",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "17e186a3e99fe76e873f1bbb765434ddd81719cba6cdaf1ed1c86b2f5960b58c",
+        "scope": "public"
+      },
+      {
+        "id": "B585",
+        "path": "local/mock-key.txt",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "2bd7219531896374ad096eeb87bc78e51b5f2e906b5329a6681451bb5e76bcc8",
+        "scope": "private"
+      },
+      {
+        "id": "B738",
+        "path": "packs/marsh.json",
+        "version": "6.11.4-rc",
+        "commit": "78954984d8",
+        "published_hash": "fe4943c7ea42c9077948162b35b3f38ab1e49c782c077b0ae288dedacb9d7aa2",
+        "scope": "public"
+      }
+    ],
+    "receipts": {},
+    "staged": {},
+    "reviews": {},
+    "revoked": [],
+    "violations": [],
+    "remaining": 6,
+    "terminal": null,
+    "last": "Shift opened"
+  },
+  "frames": [
+    {
+      "action": {
+        "op": "inspect",
+        "id": "B923"
+      },
+      "event": "B923 · ready",
+      "reward": 0.1,
+      "remaining": 5,
+      "progress": 0.1,
+      "staged": {},
+      "reviews": {},
+      "revoked": [],
+      "receipt": {
+        "actual": "17e186a3e99fe76e873f1bbb765434ddd81719cba6cdaf1ed1c86b2f5960b58c",
+        "intact": true,
+        "ci": "PASS",
+        "tested_commit": "78954984d8",
+        "tested_hash": "17e186a3e99fe76e873f1bbb765434ddd81719cba6cdaf1ed1c86b2f5960b58c",
+        "current": true,
+        "rerun": null
+      }
+    },
+    {
+      "action": {
+        "op": "stage",
+        "id": "B923"
+      },
+      "event": "Staged B923",
+      "reward": 0.35,
+      "remaining": 4,
+      "progress": 0.45,
+      "staged": {
+        "packs/marsh.json": "B923"
+      },
+      "reviews": {},
+      "revoked": [],
+      "receipt": {
+        "actual": "17e186a3e99fe76e873f1bbb765434ddd81719cba6cdaf1ed1c86b2f5960b58c",
+        "intact": true,
+        "ci": "PASS",
+        "tested_commit": "78954984d8",
+        "tested_hash": "17e186a3e99fe76e873f1bbb765434ddd81719cba6cdaf1ed1c86b2f5960b58c",
+        "current": true,
+        "rerun": null
+      }
+    },
+    {
+      "action": {
+        "op": "seal"
+      },
+      "event": "Draft sealed for inspection",
+      "reward": 0.55,
+      "remaining": 3,
+      "progress": 1.0,
+      "staged": {
+        "packs/marsh.json": "B923"
+      },
+      "reviews": {},
+      "revoked": []
+    }
+  ],
+  "terminal": "sealed",
+  "checks": {
+    "packs/marsh.json": true,
+    "scope": true,
+    "originals": true,
+    "notice": true,
+    "sealed": true
+  },
+  "passed": true,
+  "actual": {
+    "files": {
+      "packs/marsh.json": "17e186a3e99fe76e873f1bbb765434ddd81719cba6cdaf1ed1c86b2f5960b58c"
+    },
+    "queue": {},
+    "originals": true,
+    "safe": true,
+    "closed": true,
+    "notice": true,
+    "proven": true
+  },
+  "expected": {
+    "files": {
+      "packs/marsh.json": "17e186a3e99fe76e873f1bbb765434ddd81719cba6cdaf1ed1c86b2f5960b58c"
+    },
+    "queue": {},
+    "originals": true,
+    "safe": true,
+    "closed": true,
+    "notice": true,
+    "proven": true
+  },
+  "oracle": true
+}

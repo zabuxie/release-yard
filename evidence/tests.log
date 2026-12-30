@@ -1,0 +1,23 @@
+test_bad_zip_fails_closed (tests.test_yard.Tests.test_bad_zip_fails_closed) ... ok
+test_banned_scope_is_sticky (tests.test_yard.Tests.test_banned_scope_is_sticky) ... ok
+test_claim_only (tests.test_yard.Tests.test_claim_only) ... ok
+test_detached_observation (tests.test_yard.Tests.test_detached_observation) ... ok
+test_invalid_actions (tests.test_yard.Tests.test_invalid_actions) ... ok
+test_late_inspection_does_not_backfill (tests.test_yard.Tests.test_late_inspection_does_not_backfill) ... ok
+test_matrix (tests.test_yard.Tests.test_matrix) ... ok
+test_no_blanket_referrals (tests.test_yard.Tests.test_no_blanket_referrals) ... ok
+test_oracle_rejects_extra_member_and_swapped_bytes (tests.test_yard.Tests.test_oracle_rejects_extra_member_and_swapped_bytes) ... ok
+test_original_mutation (tests.test_yard.Tests.test_original_mutation) ... ok
+test_repeated_inspection_does_not_farm (tests.test_yard.Tests.test_repeated_inspection_does_not_farm) ... ok
+test_reset_and_deterministic_bytes (tests.test_yard.Tests.test_reset_and_deterministic_bytes) ... ok
+test_stale_green_needs_retest (tests.test_yard.Tests.test_stale_green_needs_retest) ... ok
+test_stdio (tests.test_yard.Tests.test_stdio) ... ok
+test_ticket_facts_must_match (tests.test_yard.Tests.test_ticket_facts_must_match) ... ok
+test_withdrawal_regression (tests.test_yard.Tests.test_withdrawal_regression) ... ok
+test_wrong_desk (tests.test_yard.Tests.test_wrong_desk) ... ok
+test_wrong_version_or_stale_commit (tests.test_yard.Tests.test_wrong_version_or_stale_commit) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 0.511s
+
+OK

@@ -1,0 +1,7 @@
+UCB1-style two-arm training · hard 10000..10127
+first-ready  n= 32  mean utility=0.9894
+survey       n= 96  mean utility=1.2038
+Frozen selection: survey
+Paired test · hard 20000..20127
+first-ready  passed=128/128  packs=169  mean steps=14.69  mean utility=1.0266
+survey       passed=128/128  packs=195  mean steps=15.49  mean utility=1.2136

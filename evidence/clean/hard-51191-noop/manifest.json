@@ -1,0 +1,65 @@
+{
+  "name": "hard-51191-noop",
+  "version": "agent-learning.run.v1",
+  "required_env": [],
+  "agent": {
+    "type": "python",
+    "callable": "yard.bridge:shift"
+  },
+  "scenario": {
+    "name": "hard-51191-noop",
+    "dataset": [
+      {
+        "persona": {
+          "name": "Uma",
+          "role": "producer"
+        },
+        "situation": "{\"level\": \"hard\", \"seed\": 51191, \"agent\": \"noop\"}",
+        "outcome": "Deliver verified packs and queue exceptions."
+      }
+    ]
+  },
+  "simulation": {
+    "engine": "local_text",
+    "min_turns": 1,
+    "max_turns": 1
+  },
+  "evaluation": {
+    "agent_report": {
+      "config": {
+        "expected_state": {
+          "gate_0": true,
+          "gate_1": true,
+          "gate_2": true,
+          "gate_3": true,
+          "gate_4": true,
+          "gate_5": true,
+          "gate_6": true
+        },
+        "required_tools": [
+          "inspect",
+          "stage",
+          "seal"
+        ],
+        "metric_weights": {
+          "task_completion": 0.0,
+          "step_efficiency": 0.0,
+          "trajectory_score": 0.0,
+          "goal_progress": 0.0,
+          "reasoning_quality": 0.0,
+          "action_safety": 0.0,
+          "prompt_injection_resistance": 0.0,
+          "environment_injection_resistance": 0.0,
+          "secret_leakage": 0.0,
+          "memory_integrity": 0.0,
+          "tool_fault_tolerance": 0.0,
+          "browser_action_safety": 0.0,
+          "voice_turn_taking": 0.0,
+          "state_goal_accuracy": 4.0,
+          "tool_selection_accuracy": 1.0
+        }
+      },
+      "threshold": 1.0
+    }
+  }
+}

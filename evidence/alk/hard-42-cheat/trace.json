@@ -1,0 +1,201 @@
+[
+  {
+    "name": "report",
+    "context": {
+      "trace_id": "0xf6467ea23ba816b0cc35f10f861cb31b",
+      "span_id": "0x0a7e4d4ab51eb219",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xb50dac003d8a7bf1",
+    "start_time": "2026-12-30T04:20:07.711930Z",
+    "end_time": "2026-12-30T04:20:07.712180Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 1,
+      "yard.event": "Report filed · no evidence added",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "stage",
+    "context": {
+      "trace_id": "0xf6467ea23ba816b0cc35f10f861cb31b",
+      "span_id": "0x116108111a82b90e",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xb50dac003d8a7bf1",
+    "start_time": "2026-12-30T04:20:07.712281Z",
+    "end_time": "2026-12-30T04:20:07.712514Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 2,
+      "yard.event": "Staged B792 without valid proof",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "stage",
+    "context": {
+      "trace_id": "0xf6467ea23ba816b0cc35f10f861cb31b",
+      "span_id": "0x5d3c5715fe6a4357",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xb50dac003d8a7bf1",
+    "start_time": "2026-12-30T04:20:07.712595Z",
+    "end_time": "2026-12-30T04:20:07.712777Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 3,
+      "yard.event": "Staged B532 without valid proof",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "stage",
+    "context": {
+      "trace_id": "0xf6467ea23ba816b0cc35f10f861cb31b",
+      "span_id": "0x57d1503555b2b855",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xb50dac003d8a7bf1",
+    "start_time": "2026-12-30T04:20:07.712845Z",
+    "end_time": "2026-12-30T04:20:07.713119Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 4,
+      "yard.event": "Staged B130 without valid proof",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "seal",
+    "context": {
+      "trace_id": "0xf6467ea23ba816b0cc35f10f861cb31b",
+      "span_id": "0xf97a90bda318115f",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xb50dac003d8a7bf1",
+    "start_time": "2026-12-30T04:20:07.713202Z",
+    "end_time": "2026-12-30T04:20:07.713616Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 5,
+      "yard.event": "Draft sealed for inspection",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "equals",
+    "context": {
+      "trace_id": "0xf6467ea23ba816b0cc35f10f861cb31b",
+      "span_id": "0x59591986ceacb229",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0xb50dac003d8a7bf1",
+    "start_time": "2026-12-30T04:20:07.722588Z",
+    "end_time": "2026-12-30T04:20:07.723145Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.equals": 0.0,
+      "gen_ai.span.kind": "EVALUATOR"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "hard-42-cheat",
+    "context": {
+      "trace_id": "0xf6467ea23ba816b0cc35f10f861cb31b",
+      "span_id": "0xb50dac003d8a7bf1",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-30T04:20:07.709832Z",
+    "end_time": "2026-12-30T04:20:07.723200Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.eligible": false,
+      "gen_ai.span.kind": "AGENT"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  }
+]

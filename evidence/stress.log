@@ -1,0 +1,7 @@
+master=2705477992  seeds=256  environment + independent audit
+level   runs/agent  good  noop  cheat  missing-proof  premature-seal
+easy           256   256     0      0              0               0
+medium         256   256     0      0              0               0
+hard           256   256     0      0              0               0
+Correct referrals: {'release': 186, 'qa': 171, 'build': 85}
+Episodes 3840 · no grader disagreements

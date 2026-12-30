@@ -1,0 +1,18 @@
+{
+  "packs/quarry.json": {
+    "owner": "release",
+    "evidence": {
+      "B926": "withdrawn",
+      "B248": "failed"
+    },
+    "supported": true
+  },
+  "packs/fjord.json": {
+    "owner": "qa",
+    "evidence": {
+      "B227": "failed",
+      "B200": "damaged"
+    },
+    "supported": true
+  }
+}

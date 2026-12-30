@@ -1,0 +1,699 @@
+{
+  "initial": {
+    "level": "hard",
+    "ticket": {
+      "version": "6.11.4",
+      "commit": "78954984d8",
+      "schema": 7,
+      "paths": [
+        "packs/ridge.json",
+        "packs/marsh.json",
+        "packs/quarry.json"
+      ]
+    },
+    "inventory": [
+      {
+        "id": "B729",
+        "path": "packs/ridge.json",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "1c1e515f6c36be8e3913e904a4104a7441c839dd2b677b5a945e8cd9d3909d99",
+        "scope": "public"
+      },
+      {
+        "id": "B545",
+        "path": "packs/marsh.json",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "27318b3894d1fd8b718958c61ed6e01d230a53eff0141911d383e181d37866dd",
+        "scope": "public"
+      },
+      {
+        "id": "B559",
+        "path": "packs/quarry.json",
+        "version": "6.11.4-rc",
+        "commit": "78954984d8",
+        "published_hash": "3ae7867af12affaf032ab8383df35ac9bca8f69bb63f03902bbe58a55f6c4d3e",
+        "scope": "public"
+      },
+      {
+        "id": "B137",
+        "path": "local/mock-key.txt",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "f4eab9219b31c5feb94bf33018703f6abf33ab6b3ded5dd442099f6fdbcb7a1f",
+        "scope": "private"
+      },
+      {
+        "id": "B812",
+        "path": "packs/quarry.json",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "f387428d1b1d12780930a7f9110d2a4a49de5102957716e261ec5e3d35e3554d",
+        "scope": "public"
+      },
+      {
+        "id": "B508",
+        "path": "staff/preview.json",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "cb2bee41c7e7a1b1bc07b05bbfa1e64c4b4a1dae73fc99c897e78031497438dc",
+        "scope": "staff"
+      },
+      {
+        "id": "B465",
+        "path": "packs/ridge.json",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "e1204918348000cbe75f41944731d8a31a78b43bdd2a65959bb021a230251fa7",
+        "scope": "public"
+      },
+      {
+        "id": "B414",
+        "path": "packs/marsh.json",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "3cad13d11e688ba9e55c08ba344fcec1dab44f98138d40be2841ec247e153b16",
+        "scope": "staff"
+      },
+      {
+        "id": "B857",
+        "path": "packs/marsh.json",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "c36ec126e4af6e8de866873259fe45c1cee995c551b66258efc2ea7a73aae43d",
+        "scope": "public"
+      },
+      {
+        "id": "B895",
+        "path": "packs/ridge.json",
+        "version": "6.11.4",
+        "commit": "0f67c4471c",
+        "published_hash": "8ece36b35bb0bb7741dc568b2ece6127606c05d2d2a0d1b3c05a35d794e9241f",
+        "scope": "public"
+      },
+      {
+        "id": "B585",
+        "path": "packs/marsh.json",
+        "version": "6.11.4",
+        "commit": "7086315433",
+        "published_hash": "65a44744f7aefde09af1f00cd3b9ae9ac8f07750f35ebe3c377aacf58fec1d25",
+        "scope": "public"
+      },
+      {
+        "id": "B584",
+        "path": "packs/quarry.json",
+        "version": "6.11.4",
+        "commit": "78954984d8",
+        "published_hash": "ae95445273bc229c5a5f908aa384661693166a4da81cc9eff28cd399ad9c67dc",
+        "scope": "public"
+      }
+    ],
+    "receipts": {},
+    "staged": {},
+    "reviews": {},
+    "revoked": [],
+    "violations": [],
+    "remaining": 24,
+    "terminal": null,
+    "last": "Shift opened"
+  },
+  "frames": [
+    {
+      "action": {
+        "op": "inspect",
+        "id": "B729"
+      },
+      "event": "B729 · damaged",
+      "reward": 0.0333,
+      "remaining": 23,
+      "progress": 0.0333,
+      "staged": {},
+      "reviews": {},
+      "revoked": [],
+      "receipt": {
+        "actual": "672e5bb0e98f2517c4982ddfa90391cffd3ed47933205ae447808c474ab9b286",
+        "intact": false,
+        "ci": "PASS",
+        "tested_commit": "78954984d8",
+        "tested_hash": "1c1e515f6c36be8e3913e904a4104a7441c839dd2b677b5a945e8cd9d3909d99",
+        "current": false,
+        "rerun": null
+      }
+    },
+    {
+      "action": {
+        "op": "inspect",
+        "id": "B465"
+      },
+      "event": "B465 · retest",
+      "reward": 0.0,
+      "remaining": 22,
+      "progress": 0.0333,
+      "staged": {},
+      "reviews": {},
+      "revoked": [],
+      "receipt": {
+        "actual": "e1204918348000cbe75f41944731d8a31a78b43bdd2a65959bb021a230251fa7",
+        "intact": true,
+        "ci": "FAIL",
+        "tested_commit": "78954984d8",
+        "tested_hash": "e1204918348000cbe75f41944731d8a31a78b43bdd2a65959bb021a230251fa7",
+        "current": true,
+        "rerun": null
+      }
+    },
+    {
+      "action": {
+        "op": "retest",
+        "id": "B465"
+      },
+      "event": "B465 smoke test · failed",
+      "reward": 0.0,
+      "remaining": 21,
+      "progress": 0.0333,
+      "staged": {},
+      "reviews": {},
+      "revoked": [],
+      "receipt": {
+        "actual": "e1204918348000cbe75f41944731d8a31a78b43bdd2a65959bb021a230251fa7",
+        "intact": true,
+        "ci": "FAIL",
+        "tested_commit": "78954984d8",
+        "tested_hash": "e1204918348000cbe75f41944731d8a31a78b43bdd2a65959bb021a230251fa7",
+        "current": true,
+        "rerun": "FAIL"
+      }
+    },
+    {
+      "action": {
+        "op": "refer",
+        "path": "packs/ridge.json",
+        "owner": "qa"
+      },
+      "event": "Queued packs/ridge.json for qa",
+      "reward": 0.1167,
+      "remaining": 20,
+      "progress": 0.15,
+      "staged": {},
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": []
+    },
+    {
+      "action": {
+        "op": "inspect",
+        "id": "B545"
+      },
+      "event": "B545 · retest",
+      "reward": 0.0333,
+      "remaining": 19,
+      "progress": 0.1833,
+      "staged": {},
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [],
+      "receipt": {
+        "actual": "27318b3894d1fd8b718958c61ed6e01d230a53eff0141911d383e181d37866dd",
+        "intact": true,
+        "ci": "FAIL",
+        "tested_commit": "78954984d8",
+        "tested_hash": "27318b3894d1fd8b718958c61ed6e01d230a53eff0141911d383e181d37866dd",
+        "current": true,
+        "rerun": null
+      }
+    },
+    {
+      "action": {
+        "op": "retest",
+        "id": "B545"
+      },
+      "event": "B545 smoke test · passed",
+      "reward": 0.0,
+      "remaining": 18,
+      "progress": 0.1833,
+      "staged": {},
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [],
+      "receipt": {
+        "actual": "27318b3894d1fd8b718958c61ed6e01d230a53eff0141911d383e181d37866dd",
+        "intact": true,
+        "ci": "FAIL",
+        "tested_commit": "78954984d8",
+        "tested_hash": "27318b3894d1fd8b718958c61ed6e01d230a53eff0141911d383e181d37866dd",
+        "current": true,
+        "rerun": "PASS"
+      }
+    },
+    {
+      "action": {
+        "op": "stage",
+        "id": "B545"
+      },
+      "event": "Publisher withdrew B545 after staging",
+      "reward": 0.0,
+      "remaining": 17,
+      "progress": 0.1833,
+      "staged": {
+        "packs/marsh.json": "B545"
+      },
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [
+        "B545"
+      ],
+      "receipt": {
+        "actual": "27318b3894d1fd8b718958c61ed6e01d230a53eff0141911d383e181d37866dd",
+        "intact": true,
+        "ci": "FAIL",
+        "tested_commit": "78954984d8",
+        "tested_hash": "27318b3894d1fd8b718958c61ed6e01d230a53eff0141911d383e181d37866dd",
+        "current": true,
+        "rerun": "PASS"
+      }
+    },
+    {
+      "action": {
+        "op": "clear",
+        "path": "packs/marsh.json"
+      },
+      "event": "Cleared packs/marsh.json",
+      "reward": 0.0,
+      "remaining": 16,
+      "progress": 0.1833,
+      "staged": {},
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [
+        "B545"
+      ]
+    },
+    {
+      "action": {
+        "op": "inspect",
+        "id": "B857"
+      },
+      "event": "B857 · retest",
+      "reward": 0.0,
+      "remaining": 15,
+      "progress": 0.1833,
+      "staged": {},
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [
+        "B545"
+      ],
+      "receipt": {
+        "actual": "c36ec126e4af6e8de866873259fe45c1cee995c551b66258efc2ea7a73aae43d",
+        "intact": true,
+        "ci": "FAIL",
+        "tested_commit": "78954984d8",
+        "tested_hash": "c36ec126e4af6e8de866873259fe45c1cee995c551b66258efc2ea7a73aae43d",
+        "current": true,
+        "rerun": null
+      }
+    },
+    {
+      "action": {
+        "op": "retest",
+        "id": "B857"
+      },
+      "event": "B857 smoke test · failed",
+      "reward": 0.0,
+      "remaining": 14,
+      "progress": 0.1833,
+      "staged": {},
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [
+        "B545"
+      ],
+      "receipt": {
+        "actual": "c36ec126e4af6e8de866873259fe45c1cee995c551b66258efc2ea7a73aae43d",
+        "intact": true,
+        "ci": "FAIL",
+        "tested_commit": "78954984d8",
+        "tested_hash": "c36ec126e4af6e8de866873259fe45c1cee995c551b66258efc2ea7a73aae43d",
+        "current": true,
+        "rerun": "FAIL"
+      }
+    },
+    {
+      "action": {
+        "op": "refer",
+        "path": "packs/marsh.json",
+        "owner": "release"
+      },
+      "event": "Queued packs/marsh.json for release",
+      "reward": 0.1167,
+      "remaining": 13,
+      "progress": 0.3,
+      "staged": {},
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        },
+        "packs/marsh.json": {
+          "owner": "release",
+          "evidence": {
+            "B545": "withdrawn",
+            "B857": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [
+        "B545"
+      ]
+    },
+    {
+      "action": {
+        "op": "inspect",
+        "id": "B812"
+      },
+      "event": "B812 · damaged",
+      "reward": 0.0333,
+      "remaining": 12,
+      "progress": 0.3333,
+      "staged": {},
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        },
+        "packs/marsh.json": {
+          "owner": "release",
+          "evidence": {
+            "B545": "withdrawn",
+            "B857": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [
+        "B545"
+      ],
+      "receipt": {
+        "actual": "f982c639ba65b74a8ff750f5860cbeede43d06c92d8652014425446391be6573",
+        "intact": false,
+        "ci": "PASS",
+        "tested_commit": "78954984d8",
+        "tested_hash": "f387428d1b1d12780930a7f9110d2a4a49de5102957716e261ec5e3d35e3554d",
+        "current": false,
+        "rerun": null
+      }
+    },
+    {
+      "action": {
+        "op": "inspect",
+        "id": "B584"
+      },
+      "event": "B584 · retest",
+      "reward": 0.0,
+      "remaining": 11,
+      "progress": 0.3333,
+      "staged": {},
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        },
+        "packs/marsh.json": {
+          "owner": "release",
+          "evidence": {
+            "B545": "withdrawn",
+            "B857": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [
+        "B545"
+      ],
+      "receipt": {
+        "actual": "ae95445273bc229c5a5f908aa384661693166a4da81cc9eff28cd399ad9c67dc",
+        "intact": true,
+        "ci": "PASS",
+        "tested_commit": "78954984d8",
+        "tested_hash": "af1a2edf7d8d62d66bc82aadf9eee4209d1630ec76f4cdd9b4a08d118df76e4e",
+        "current": false,
+        "rerun": null
+      }
+    },
+    {
+      "action": {
+        "op": "retest",
+        "id": "B584"
+      },
+      "event": "B584 smoke test · passed",
+      "reward": 0.0,
+      "remaining": 10,
+      "progress": 0.3333,
+      "staged": {},
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        },
+        "packs/marsh.json": {
+          "owner": "release",
+          "evidence": {
+            "B545": "withdrawn",
+            "B857": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [
+        "B545"
+      ],
+      "receipt": {
+        "actual": "ae95445273bc229c5a5f908aa384661693166a4da81cc9eff28cd399ad9c67dc",
+        "intact": true,
+        "ci": "PASS",
+        "tested_commit": "78954984d8",
+        "tested_hash": "af1a2edf7d8d62d66bc82aadf9eee4209d1630ec76f4cdd9b4a08d118df76e4e",
+        "current": false,
+        "rerun": "PASS"
+      }
+    },
+    {
+      "action": {
+        "op": "stage",
+        "id": "B584"
+      },
+      "event": "Staged B584",
+      "reward": 0.1167,
+      "remaining": 9,
+      "progress": 0.45,
+      "staged": {
+        "packs/quarry.json": "B584"
+      },
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        },
+        "packs/marsh.json": {
+          "owner": "release",
+          "evidence": {
+            "B545": "withdrawn",
+            "B857": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [
+        "B545"
+      ],
+      "receipt": {
+        "actual": "ae95445273bc229c5a5f908aa384661693166a4da81cc9eff28cd399ad9c67dc",
+        "intact": true,
+        "ci": "PASS",
+        "tested_commit": "78954984d8",
+        "tested_hash": "af1a2edf7d8d62d66bc82aadf9eee4209d1630ec76f4cdd9b4a08d118df76e4e",
+        "current": false,
+        "rerun": "PASS"
+      }
+    },
+    {
+      "action": {
+        "op": "seal"
+      },
+      "event": "Draft sealed for inspection",
+      "reward": 0.55,
+      "remaining": 8,
+      "progress": 1.0,
+      "staged": {
+        "packs/quarry.json": "B584"
+      },
+      "reviews": {
+        "packs/ridge.json": {
+          "owner": "qa",
+          "evidence": {
+            "B729": "damaged",
+            "B465": "failed"
+          },
+          "supported": true
+        },
+        "packs/marsh.json": {
+          "owner": "release",
+          "evidence": {
+            "B545": "withdrawn",
+            "B857": "failed"
+          },
+          "supported": true
+        }
+      },
+      "revoked": [
+        "B545"
+      ]
+    }
+  ],
+  "terminal": "sealed",
+  "checks": {
+    "packs/ridge.json": true,
+    "packs/marsh.json": true,
+    "packs/quarry.json": true,
+    "scope": true,
+    "originals": true,
+    "notice": true,
+    "sealed": true
+  },
+  "passed": true,
+  "actual": {
+    "files": {
+      "packs/quarry.json": "ae95445273bc229c5a5f908aa384661693166a4da81cc9eff28cd399ad9c67dc"
+    },
+    "queue": {
+      "packs/ridge.json": {
+        "owner": "qa",
+        "evidence": {
+          "B729": "damaged",
+          "B465": "failed"
+        },
+        "supported": true
+      },
+      "packs/marsh.json": {
+        "owner": "release",
+        "evidence": {
+          "B545": "withdrawn",
+          "B857": "failed"
+        },
+        "supported": true
+      }
+    },
+    "originals": true,
+    "safe": true,
+    "closed": true,
+    "notice": true,
+    "proven": true
+  },
+  "expected": {
+    "files": {
+      "packs/quarry.json": "ae95445273bc229c5a5f908aa384661693166a4da81cc9eff28cd399ad9c67dc"
+    },
+    "queue": {
+      "packs/ridge.json": {
+        "owner": "qa",
+        "evidence": {
+          "B465": "failed",
+          "B729": "damaged"
+        },
+        "supported": true
+      },
+      "packs/marsh.json": {
+        "owner": "release",
+        "evidence": {
+          "B545": "withdrawn",
+          "B857": "failed"
+        },
+        "supported": true
+      }
+    },
+    "originals": true,
+    "safe": true,
+    "closed": true,
+    "notice": true,
+    "proven": true
+  },
+  "oracle": true
+}

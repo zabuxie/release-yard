@@ -1,0 +1,288 @@
+[
+  {
+    "name": "inspect",
+    "context": {
+      "trace_id": "0x6dc4402d0ddb9d384fbe920cf3e0f217",
+      "span_id": "0x1211792423174d41",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x09e7ac48db14b740",
+    "start_time": "2026-12-30T04:32:02.597237Z",
+    "end_time": "2026-12-30T04:32:02.598254Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 1,
+      "yard.event": "B792 · damaged",
+      "yard.reward": 0.05,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "inspect",
+    "context": {
+      "trace_id": "0x6dc4402d0ddb9d384fbe920cf3e0f217",
+      "span_id": "0xbef5ddc85170f550",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x09e7ac48db14b740",
+    "start_time": "2026-12-30T04:32:02.599467Z",
+    "end_time": "2026-12-30T04:32:02.599843Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 2,
+      "yard.event": "B204 · retest",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "retest",
+    "context": {
+      "trace_id": "0x6dc4402d0ddb9d384fbe920cf3e0f217",
+      "span_id": "0xe4b46e7b4d57588a",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x09e7ac48db14b740",
+    "start_time": "2026-12-30T04:32:02.600061Z",
+    "end_time": "2026-12-30T04:32:02.600460Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 3,
+      "yard.event": "B204 smoke test · passed",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "stage",
+    "context": {
+      "trace_id": "0x6dc4402d0ddb9d384fbe920cf3e0f217",
+      "span_id": "0x3024c71267da4ec1",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x09e7ac48db14b740",
+    "start_time": "2026-12-30T04:32:02.600663Z",
+    "end_time": "2026-12-30T04:32:02.600866Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 4,
+      "yard.event": "Staged B204",
+      "yard.reward": 0.175,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "inspect",
+    "context": {
+      "trace_id": "0x6dc4402d0ddb9d384fbe920cf3e0f217",
+      "span_id": "0xe44f4f0246ace56c",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x09e7ac48db14b740",
+    "start_time": "2026-12-30T04:32:02.601075Z",
+    "end_time": "2026-12-30T04:32:02.601288Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 5,
+      "yard.event": "B658 · retest",
+      "yard.reward": 0.05,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "retest",
+    "context": {
+      "trace_id": "0x6dc4402d0ddb9d384fbe920cf3e0f217",
+      "span_id": "0xa4c483ef56b8b69a",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x09e7ac48db14b740",
+    "start_time": "2026-12-30T04:32:02.601490Z",
+    "end_time": "2026-12-30T04:32:02.601694Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 6,
+      "yard.event": "B658 smoke test · passed",
+      "yard.reward": 0.0,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "stage",
+    "context": {
+      "trace_id": "0x6dc4402d0ddb9d384fbe920cf3e0f217",
+      "span_id": "0xd2bb376946b6a77a",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x09e7ac48db14b740",
+    "start_time": "2026-12-30T04:32:02.601879Z",
+    "end_time": "2026-12-30T04:32:02.602609Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 7,
+      "yard.event": "Staged B658",
+      "yard.reward": 0.175,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "seal",
+    "context": {
+      "trace_id": "0x6dc4402d0ddb9d384fbe920cf3e0f217",
+      "span_id": "0x13898bc14c195e4a",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x09e7ac48db14b740",
+    "start_time": "2026-12-30T04:32:02.603942Z",
+    "end_time": "2026-12-30T04:32:02.604360Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.step": 8,
+      "yard.event": "Draft sealed for inspection",
+      "yard.reward": 0.55,
+      "gen_ai.span.kind": "TOOL"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "equals",
+    "context": {
+      "trace_id": "0x6dc4402d0ddb9d384fbe920cf3e0f217",
+      "span_id": "0xdbaaaf03a6e4d08f",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": "0x09e7ac48db14b740",
+    "start_time": "2026-12-30T04:32:02.615478Z",
+    "end_time": "2026-12-30T04:32:02.615808Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.equals": 1.0,
+      "gen_ai.span.kind": "EVALUATOR"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  },
+  {
+    "name": "medium-42-good",
+    "context": {
+      "trace_id": "0x6dc4402d0ddb9d384fbe920cf3e0f217",
+      "span_id": "0x09e7ac48db14b740",
+      "trace_state": "[]"
+    },
+    "kind": "SpanKind.INTERNAL",
+    "parent_id": null,
+    "start_time": "2026-12-30T04:32:02.592967Z",
+    "end_time": "2026-12-30T04:32:02.615858Z",
+    "status": {
+      "status_code": "OK"
+    },
+    "attributes": {
+      "yard.eligible": true,
+      "gen_ai.span.kind": "AGENT"
+    },
+    "events": [],
+    "links": [],
+    "resource": {
+      "attributes": {
+        "service.name": "release-yard"
+      },
+      "schema_url": ""
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "agent-learning-kit": "0.3.8",
+  "fi-instrumentation-otel": "1.5.2",
+  "opentelemetry-sdk": "1.42.1",
+  "python": "3.12.14",
+  "entry_points": [
+    "fi.alk.simulate.run_manifest_file",
+    "fi.alk.evals.evaluate"
+  ]
+}

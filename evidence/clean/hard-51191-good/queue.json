@@ -1,0 +1,18 @@
+{
+  "packs/marsh.json": {
+    "owner": "release",
+    "evidence": {
+      "B254": "damaged",
+      "B839": "withdrawn"
+    },
+    "supported": true
+  },
+  "packs/ridge.json": {
+    "owner": "qa",
+    "evidence": {
+      "B960": "failed",
+      "B295": "failed"
+    },
+    "supported": true
+  }
+}

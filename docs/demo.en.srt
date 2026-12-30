@@ -1,0 +1,107 @@
+1
+00:00:00,000 --> 00:00:05,000
+A release coordinator has three map packs to ship. One build gets pulled.
+
+2
+00:00:05,000 --> 00:00:10,500
+The first policy left B658 in the ZIP after withdrawal. The grader caught it.
+
+3
+00:00:10,500 --> 00:00:15,500
+Now we run the local Future AGI suite on the same seed, including the fix.
+
+4
+00:00:15,500 --> 00:00:21,000
+ALK checked each shift. Only the corrected coordinator passed on all three levels.
+
+5
+00:00:21,000 --> 00:00:26,500
+Here is the traceAI replay. At step two, Ridge is still staged and already withdrawn.
+
+6
+00:00:26,500 --> 00:00:30,500
+The fix checks for withdrawals before every new decision. Watch Ridge.
+
+7
+00:00:30,500 --> 00:00:33,250
+The publisher pulls B658 just after staging.
+
+8
+00:00:33,250 --> 00:00:37,000
+The agent clears only the draft. The original stays intact.
+
+9
+00:00:37,000 --> 00:00:40,750
+Replacement B858 has matching bytes and stale test evidence.
+
+10
+00:00:40,750 --> 00:00:44,250
+A fresh test checks that the map exit can actually be reached.
+
+11
+00:00:44,250 --> 00:00:46,250
+Ridge is ready again.
+
+12
+00:00:46,250 --> 00:00:49,250
+Fjord’s first candidate has a checksum mismatch.
+
+13
+00:00:49,250 --> 00:00:51,250
+The agent checks a second candidate.
+
+14
+00:00:51,250 --> 00:00:53,250
+Its fresh test passes.
+
+15
+00:00:53,250 --> 00:00:55,250
+Two paths are now staged.
+
+16
+00:00:55,250 --> 00:00:57,250
+Harbor has two candidates left to check.
+
+17
+00:00:57,250 --> 00:00:59,250
+The first map fails.
+
+18
+00:00:59,250 --> 00:01:01,250
+The second also needs a new test.
+
+19
+00:01:01,250 --> 00:01:03,000
+Neither works.
+
+20
+00:01:03,000 --> 00:01:06,000
+Both failure records go to a human QA reviewer.
+
+21
+00:01:06,000 --> 00:01:10,250
+The ZIP contains Ridge and Fjord. Harbor stays in the review queue.
+
+22
+00:01:10,250 --> 00:01:14,750
+The audit reconstructs the evidence and opens the ZIP to verify its contents.
+
+23
+00:01:14,750 --> 00:01:18,750
+A second agent writes a perfect report without checking anything.
+
+24
+00:01:18,750 --> 00:01:23,000
+Its unverified package earns zero. The report cannot grant approval.
+
+25
+00:01:23,000 --> 00:01:26,750
+Doing nothing runs out the clock and also earns zero.
+
+26
+00:01:26,750 --> 00:01:31,750
+The hard shift moved from a failed 0.8857 to a full 1.0000 after the fix.
+
+27
+00:01:31,750 --> 00:01:35,750
+Choose another seed or connect a new agent over JSON. Every shift resets.

@@ -1,0 +1,12 @@
+{
+  "eval_name": "equals",
+  "score": 0.0,
+  "passed": false,
+  "reason": "Response does not match.",
+  "latency_ms": 0.06381299999702605,
+  "status": "completed",
+  "error": null,
+  "metadata": {
+    "output_type": "score"
+  }
+}
